@@ -2,6 +2,20 @@
 
 A data engineering project that demonstrates a complete ETL pipeline for movie data with an interactive analytics dashboard.
 
+## Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/s1.png)
+
+### Data Analysis
+![Data Analysis](screenshots/s2.png)
+
+### User Analytics
+![User Analytics](screenshots/s3.png)
+
+### ETL Pipeline Metrics
+![ETL Metrics](screenshots/s4.png)
+
 ## What This Project Does
 
 This project takes raw movie data from multiple sources, cleans and processes it, then loads it into a database. Finally, it provides an interactive dashboard to explore the data and gain insights.
